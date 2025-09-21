@@ -1,0 +1,24 @@
+ {
+  "name": "products_search_index",
+  "database": "firenexa",
+  "collectionName": "products",
+  "mappings": {
+    "dynamic": false,
+    "fields": {
+      "title": {
+        "type": "text",
+        "analyzer": "lucence.standard"
+      },
+      "description": {
+        "type": "text",
+        "analyzer": "lucence.standard"
+      },
+      "categories": {
+        "type": "stringFacet"
+      },
+      "price": {
+        "type": "numberFacet"
+      }
+    }
+  }
+}

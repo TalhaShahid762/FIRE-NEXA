@@ -1,0 +1,10 @@
+{
+  "buyer": {
+    "email": "buyer.test@example.com",
+    "password": "password123"
+  },
+  "seller": {
+    "email": "seller.test@example.com",
+    "password": "password123"
+  }
+}

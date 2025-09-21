@@ -1,0 +1,4 @@
+Flask
+pymongo
+firebase-admin
+python-dotenv

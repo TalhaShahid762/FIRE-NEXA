@@ -1,0 +1,7 @@
+{
+  "title": "Cypress Test Product",
+  "description": "A great product uploaded via an automated test.",
+  "price": 19.99,
+  "category": "Electronics",
+  "inventory": 100
+}
